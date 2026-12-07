@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Sabor de Girardot | Restaurante</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <h1>🍽️ El Sabor de Girardot</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#menu">Menú</a>
+      <a href="#reservar">Reservar</a>
+      <button id="btn-carrito">🛒 Carrito (<span id="contador">0</span>)</button>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="inicio" class="hero">
+    <h2>Comida casera con sabor a Girardot</h2>
+    <p>La mejor mojarra, el mejor sancocho y la mejor atención.</p>
+    <a href="#menu" class="btn-principal">Ver Menú</a>
+  </section>
+
+  <!-- FILTROS -->
+  <section id="menu">
+    <h2>📋 Nuestro Menú</h2>
+    <div class="filtros">
+      <button class="filtro activo" data-categoria="todos">Todos</button>
+      <button class="filtro" data-categoria="platos">Platos Fuertes</button>
+      <button class="filtro" data-categoria="bebidas">Bebidas</button>
+      <button class="filtro" data-categoria="postres">Postres</button>
+    </div>
+
+    <div class="grid-menu" id="grid-menu">
+      <!-- Los platos se cargan desde JS -->
+    </div>
+  </section>
+
+  <!-- CARRITO -->
+  <section id="carrito" class="oculto">
+    <h2>🛒 Tu Pedido</h2>
+    <ul id="lista-carrito"></ul>
+    <p><strong>Total: $<span id="total">0</span></strong></p>
+    <button id="vaciar" class="btn-secundario">Vaciar carrito</button>
+    <button id="pedir" class="btn-principal">Hacer Pedido por WhatsApp</button>
+  </section>
+
+  <!-- RESERVA -->
+  <section id="reservar">
+    <h2>📅 Reserva tu Mesa</h2>
+    <form id="form-reserva">
+      <input type="text" id="nombre" placeholder="Tu nombre" required>
+      <input type="date" id="fecha" required>
+      <input type="number" id="personas" placeholder="N° personas" min="1" max="20" required>
+      <button type="submit" class="btn-principal">Reservar Mesa</button>
+    </form>
+    <p id="mensaje-reserva"></p>
+  </section>
+
+  <footer>
+    <p>© 2026 El Sabor de Girardot - Juan Ruiz | Girardot, Colombia</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
